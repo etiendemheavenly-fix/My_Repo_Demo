@@ -10,5 +10,3 @@ A web-based platform designed to bridge the communication gap between university
 ## How to Run Locally
 1. Clone the repository: `git clone <your-repo-url>`
 2. Open `index.html` in any web browser.
-# here you go
-# when in class

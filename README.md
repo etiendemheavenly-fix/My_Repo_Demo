@@ -1,4 +1,4 @@
-# Campus-Connect
+# Campus-Connect project
 
 A web-based platform designed to bridge the communication gap between university students, clubs, and campus resources.
 
